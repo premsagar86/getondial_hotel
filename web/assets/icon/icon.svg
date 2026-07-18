@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background Red Square -->
+  <rect width="512" height="512" fill="#EE3535" rx="100"/>
+  
+  <!-- Highlight/Shadow effect -->
+  <defs>
+    <linearGradient id="redGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FB6B6B;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#D42B2B;stop-opacity:0.8" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Phone Icon - Hotel/Booking themed -->
+  <g transform="translate(256, 256)">
+    <!-- Phone body -->
+    <rect x="-90" y="-140" width="180" height="280" rx="20" fill="white" stroke="white" stroke-width="2"/>
+    
+    <!-- Phone screen area -->
+    <rect x="-80" y="-130" width="160" height="200" rx="12" fill="#F8F8F8" stroke="none"/>
+    
+    <!-- Building/Hotel representation on screen -->
+    <g fill="#EE3535">
+      <!-- Hotel building outline -->
+      <rect x="-50" y="-100" width="100" height="120" rx="4"/>
+      
+      <!-- Windows -->
+      <rect x="-40" y="-85" width="12" height="12" fill="white"/>
+      <rect x="-15" y="-85" width="12" height="12" fill="white"/>
+      <rect x="10" y="-85" width="12" height="12" fill="white"/>
+      
+      <rect x="-40" y="-60" width="12" height="12" fill="white"/>
+      <rect x="-15" y="-60" width="12" height="12" fill="white"/>
+      <rect x="10" y="-60" width="12" height="12" fill="white"/>
+      
+      <rect x="-40" y="-35" width="12" height="12" fill="white"/>
+      <rect x="-15" y="-35" width="12" height="12" fill="white"/>
+      <rect x="10" y="-35" width="12" height="12" fill="white"/>
+    </g>
+    
+    <!-- Door at bottom -->
+    <rect x="-20" y="10" width="40" height="25" rx="2" fill="#D42B2B" stroke="white" stroke-width="1"/>
+    
+    <!-- Phone notch/status bar -->
+    <rect x="-75" y="-125" width="150" height="8" rx="4" fill="#E0E0E0" opacity="0.6"/>
+    
+    <!-- Home button area -->
+    <circle cx="0" cy="85" r="12" fill="none" stroke="#E0E0E0" stroke-width="2"/>
+    
+    <!-- Red accent elements -->
+    <g stroke="#EE3535" stroke-width="3" fill="none">
+      <!-- Check mark or location pin -->
+      <path d="M 0 -50 L -15 -65 M 0 -50 L 15 -30" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  
+  <!-- Corner accents for premium feel -->
+  <g stroke="#FB6B6B" stroke-width="8" fill="none" stroke-linecap="round">
+    <path d="M 30 30 L 80 30 L 80 80" opacity="0.3"/>
+    <path d="M 482 482 L 432 482 L 432 432" opacity="0.3"/>
+  </g>
+</svg>
